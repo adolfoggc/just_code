@@ -1,0 +1,8 @@
+Create a palindrome function
+
+1 - Must validate a string and not care about the case of the original string
+2 - Must ignore blank spaces
+
+Done in:
+Ruby
+JS
