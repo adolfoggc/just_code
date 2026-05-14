@@ -3,3 +3,8 @@ Create a calculator that accepts strings
 1 - Must use operation precedence to figure out what operation goes first.
 2 - Must accept parenthesis
 3 - Check if there's parenthesis to avoid a long unnecessary process before calculation
+
+Examples:
+"1+2" -> 3
+"3+4-2" -> 5
+"8+8/2-7*2+28" -> 26
