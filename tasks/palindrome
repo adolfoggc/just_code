@@ -3,6 +3,15 @@ Create a palindrome function
 1 - Must validate a string and not care about the case of the original string
 2 - Must ignore blank spaces
 
+Example:
+"Socorram me subi no onibus em marrocos" -> palindrome
+"Luz azul" -> palindrome
+"Roma me tem amor" -> palindrome
+"A Rita atira" -> palindrome
+"A Rita irrita" -> not palindrome
+
 Done in:
 Ruby
 JS
+Python
+
